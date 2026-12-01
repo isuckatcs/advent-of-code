@@ -11,3 +11,4 @@ Advent of Code Solutions in C++, Rust, Java, Kotlin, Swift, Go, Ruby, C#, Dart a
 | 2023 | C++, Rust, Mojo 🔥 |
 | 2024 | Ruby |
 | 2025 | Dart |
+| 2026 | Python |
