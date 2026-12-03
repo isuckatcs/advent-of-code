@@ -1,5 +1,5 @@
 # Advent of Code
-Advent of Code Solutions in C++, Rust, Java, Kotlin, Swift, Go, Ruby, C#, Dart and Mojo 🔥
+Advent of Code Solutions in C++, Rust, Java, Kotlin, Swift, Go, Ruby, C#, Dart, Python and Mojo 🔥
 
 |Year| Language |
 |--|--|
